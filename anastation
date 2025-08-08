@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Комплименты для девушки</title>
+  <style>
+    body {
+      background-color: pink; /* розовый фон */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      text-align: center;
+    }
+    .heart-button {
+      font-size: 50px;
+      color: red;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      transition: transform 0.2s;
+    }
+    .heart-button:hover {
+      transform: scale(1.1);
+    }
+    .compliment {
+      margin-top: 20px;
+      font-size: 24px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <button class="heart-button" onclick="giveCompliment()">❤️</button>
+    <div class="compliment" id="compliment"></div>
+  </div>
+
+  <script>
+    const compliments = [
+      "Ты — невероятно красивая!",
+      "Твоя улыбка просто очаровательна!",
+      "Ты делаешь мир лучше!",
+      "С тобой легко и приятно общаться!",
+      "Ты словно ангел на Земле!",
+      "Твоя доброта восхищает!",
+      "Ты невероятно умна и талантлива!"
+    ];
+
+    function giveCompliment() {
+      const randomIndex = Math.floor(Math.random() * compliments.length);
+      document.getElementById("compliment").textContent = compliments[randomIndex];
+    }
+  </script>
+</body>
+</html>
